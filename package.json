@@ -1,0 +1,17 @@
+{
+  "name": "week10",
+  "version": "1.0.0",
+  "description": "Express product CRUD app with REST API and frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

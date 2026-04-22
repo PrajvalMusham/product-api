@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products CRUD App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="panel">
+      <h1>Products CRUD</h1>
+      <p>Use the form to create products and manage them through the REST API.</p>
+
+      <form id="productForm" class="form-grid">
+        <input type="hidden" id="productId" />
+
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="price">Price</label>
+        <input id="price" name="price" type="number" step="0.01" min="0" required />
+
+        <label for="category">Category</label>
+        <input id="category" name="category" type="text" required />
+
+        <label for="stock">Stock</label>
+        <input id="stock" name="stock" type="number" min="0" required />
+
+        <div class="actions">
+          <button type="submit" id="saveBtn">Save Product</button>
+          <button type="button" id="cancelBtn" class="secondary" hidden>Cancel Edit</button>
+        </div>
+      </form>
+
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Product List</h2>
+      <button id="refreshBtn" class="secondary">Refresh</button>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Price</th>
+              <th>Category</th>
+              <th>Stock</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="productsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
